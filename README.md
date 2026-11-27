@@ -8,7 +8,7 @@ uvicorn main:app --reload
 pip install alembic
 alembic init alembic
 
-# Comnfigurações alembic
+# Configurações alembic
 No ficheiro alembic.ini, alterar o caminho da base de dados (sqlalchemy.url)
 No ficheiro env.py, importar a variável Base
 import sys
